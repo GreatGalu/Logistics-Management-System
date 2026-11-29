@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Logistics_Management_System</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- ImplicitUsings deshabilitado: todos los using son explícitos y controlados -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Optimize>false</Optimize>
+    <ApplicationIcon />
+    <AssemblyName>LogisticsManagementSystem</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>Universidad — Estructuras de Datos e Ingeniería de Software</Authors>
+    <Description>Sistema de Gestión Logística y Ruteo Dinámico de Envíos — v1 Prototipo</Description>
+  </PropertyGroup>
+
+</Project>
